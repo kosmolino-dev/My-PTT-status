@@ -1,21 +1,21 @@
 {
   "schema": 1,
-  "collected_at": 1796720450,
+  "collected_at": 1796724119,
   "host": {
-    "uptime_s": 6739771,
-    "load_1m": 0.03,
+    "uptime_s": 6743441,
+    "load_1m": 0.00,
     "mem_total_mb": 952,
-    "mem_available_mb": 455,
+    "mem_available_mb": 453,
     "disk_used_pct": 19,
-    "disk_free_mb": 23398,
-    "tx_bytes_total": 1280779034,
-    "rx_bytes_total": 3391860222,
+    "disk_free_mb": 23397,
+    "tx_bytes_total": 1281180178,
+    "rx_bytes_total": 3392488608,
     "tls_days_left": 71
   },
   "containers": {
-    "livekit": {"state":"running","restarts":0,"uptime_s":6739742},
-    "tokens": {"state":"running","restarts":0,"uptime_s":6703472},
-    "caddy": {"state":"running","restarts":0,"uptime_s":6739742}
+    "livekit": {"state":"running","restarts":0,"uptime_s":6743411},
+    "tokens": {"state":"running","restarts":0,"uptime_s":6707141},
+    "caddy": {"state":"running","restarts":0,"uptime_s":6743411}
   },
   "usage": {
     "devices": 6,
@@ -38,7 +38,7 @@
     "tracebacks": 0
   },
   "backup": {
-    "age_hours": 5,
+    "age_hours": 6,
     "last_result": "success"
   }
 }
